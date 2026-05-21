@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Generated model files
+models/*.joblib
+models/*.pkl
+
+# Local data exports
+outputs/
+classified_events.csv
+
+# Private or sensitive documents
+private/
+docs/private/
+*certificate*.pdf
+*Certificate*.pdf
+*CERTIFICATE*.pdf
+*marksheet*.pdf
+*id-card*.pdf
+
+# System files
+.DS_Store
+Thumbs.db

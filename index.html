@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dual-Purpose Hyper-Heuristic SVM for Big Data Security</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <p class="eyebrow">Machine Learning · SVM · Big Data Security</p>
+      <h1>Dual-Purpose Hyper-Heuristic SVM for Big Data Security</h1>
+      <p class="lead">
+        A cleaned portfolio version of a published machine learning project focused on classifying cybersecurity issues in big data environments.
+      </p>
+      <div class="actions">
+        <a href="README.md">Read Documentation</a>
+        <a href="docs/REPORT_SUMMARY.md" class="secondary">View Report Summary</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>Project Goal</h2>
+        <p>
+          Detect and classify security-related events using a Support Vector Machine pipeline with hyper-heuristic model selection.
+        </p>
+      </article>
+      <article class="card">
+        <h2>Model Approach</h2>
+        <p>
+          Candidate SVM models are compared using cross-validation. The final model balances accuracy, macro F1 score, and benign false-positive control.
+        </p>
+      </article>
+      <article class="card">
+        <h2>Problem Domain</h2>
+        <p>
+          Big data environments produce high-volume event logs, making manual detection of malicious behavior difficult and slow.
+        </p>
+      </article>
+    </section>
+
+    <section class="panel">
+      <h2>Threat Categories</h2>
+      <ul class="tags">
+        <li>Benign</li>
+        <li>DoS</li>
+        <li>Malware</li>
+        <li>Phishing</li>
+        <li>Brute Force</li>
+        <li>Data Exfiltration</li>
+      </ul>
+    </section>
+
+    <section class="panel split">
+      <div>
+        <h2>Run Locally</h2>
+        <pre><code>python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python3 src/train_model.py</code></pre>
+      </div>
+      <div>
+        <h2>Predict Example</h2>
+        <pre><code>python3 src/predict.py \
+  --text "many failed ssh login attempts" \
+  --packets 300 \
+  --failed-logins 90 \
+  --entropy 4.8 \
+  --ports 2</code></pre>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
